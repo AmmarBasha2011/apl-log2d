@@ -1,0 +1,20 @@
+{
+  "name": "log2d",
+  "package": "log2d",
+  "version": "1.0.0",
+  "title": "مكتبة log2d للغة APL",
+  "description": "مكتبة log2d للغة APL. كلمات عربية للغة APL تلف حزمة log2d.",
+  "entry": "log2d_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "log2d"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "log2d"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-log2d"
+}
