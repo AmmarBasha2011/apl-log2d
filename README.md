@@ -1,3 +1,5 @@
+Last updated: 2026-12-22
+
 # مكتبة log2d للغة APL
 
 مكتبة log2d للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `log2d`.
